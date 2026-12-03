@@ -589,14 +589,29 @@ footer { background: var(--ink); color: rgba(255,255,255,.5); padding: 48px 5vw 
 .reveal.d1 { transition-delay: .1s; }
 .reveal.d2 { transition-delay: .2s; }
 .reveal.d3 { transition-delay: .3s; }
+
+/* ── NEW BOOK: TECHNOLOGY IS A TOOL ── */
+.techbook { background: var(--ink); padding: 90px 5vw; border-top: 3px solid var(--gold); }
+.techbook-inner { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 5fr 6fr; gap: 64px; align-items: center; }
+.techbook-img img { width: 100%; max-width: 420px; margin: 0 auto; filter: drop-shadow(0 24px 40px rgba(0,0,0,.55)); }
+.techbook-label { display: inline-block; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); background: var(--gold2); padding: 5px 12px; border-radius: 2px; font-weight: 700; margin-bottom: 18px; }
+.techbook-heading { font-family: 'Playfair Display', serif; font-size: clamp(28px, 3.6vw, 44px); font-weight: 700; line-height: 1.15; color: #fff; margin-bottom: 8px; }
+.techbook-sub { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(16px, 1.8vw, 20px); color: var(--gold2); margin-bottom: 22px; }
+.techbook-body p { font-size: 15px; color: rgba(255,255,255,.75); line-height: 1.85; margin-bottom: 14px; }
+.techbook-body strong { color: #fff; font-weight: 600; }
+.techbook-list { list-style: none; margin: 18px 0 26px; }
+.techbook-list li { font-size: 14px; color: rgba(255,255,255,.85); line-height: 1.6; padding: 6px 0 6px 22px; position: relative; }
+.techbook-list li::before { content: ''; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; background: var(--teal2); border-radius: 50%; }
+.techbook-note { font-size: 12px; color: rgba(255,255,255,.5); margin-top: 14px; letter-spacing: .04em; }
+@media(max-width: 800px) { .techbook-inner { grid-template-columns: 1fr; gap: 36px; } .techbook-img { order: -1; } .techbook { padding: 64px 5vw; } }
 </style>
 </head>
 <body>
 
 <!-- Announcement Bar -->
 <div class="ann-bar" id="annBar">
-  <span>🎉 <strong>FREE EBOOK & AUDIOBOOK</strong> — the whole story, no cost, right now</span>
-  <a href="#free" class="ann-link">Get It Free</a>
+  <span>📘 <strong>NEW BOOK</strong> — Technology Is a Tool, People Are the Point</span>
+  <a href="#techbook" class="ann-link">See the Book</a>
   <button class="ann-close" onclick="document.getElementById('annBar').style.display='none'" aria-label="Dismiss">×</button>
 </div>
 
@@ -607,7 +622,8 @@ footer { background: var(--ink); color: rgba(255,255,255,.5); padding: 48px 5vw 
     <span></span><span></span><span></span>
   </button>
   <ul class="nav-links">
-    <li><a href="#pitch">The Book</a></li>
+    <li><a href="#techbook">New Book</a></li>
+    <li><a href="#pitch">The Novel</a></li>
     <li><a href="#free">Free Ebook & Audiobook</a></li>
     <li><a href="#author">Author</a></li>
     <li><a href="/discuss">Discussion Guide</a></li>
@@ -616,7 +632,8 @@ footer { background: var(--ink); color: rgba(255,255,255,.5); padding: 48px 5vw 
   </ul>
 </nav>
 <div class="mob-menu" id="mobNav">
-  <a href="#pitch" onclick="document.getElementById('mobNav').classList.remove('open')">The Book</a>
+  <a href="#techbook" onclick="document.getElementById('mobNav').classList.remove('open')">New Book</a>
+  <a href="#pitch" onclick="document.getElementById('mobNav').classList.remove('open')">The Novel</a>
   <a href="#free" onclick="document.getElementById('mobNav').classList.remove('open')">Free Ebook & Audiobook</a>
   <a href="#author" onclick="document.getElementById('mobNav').classList.remove('open')">Author</a>
   <a href="/discuss" onclick="document.getElementById('mobNav').classList.remove('open')">Discussion Guide</a>
@@ -648,6 +665,36 @@ footer { background: var(--ink); color: rgba(255,255,255,.5); padding: 48px 5vw 
   </div>
 </section>
 
+
+<!-- New Book: Technology Is a Tool -->
+<section class="techbook" id="techbook">
+  <div class="techbook-inner">
+    <div class="techbook-img reveal">
+      <a href="https://a.co/d/08i4aUgG" target="_blank" rel="noopener"><img src="images/techbook.png" alt="Technology Is a Tool, People Are the Point: A Blueprint for a Flourishing Society with AI and Automation by Nick Duda" loading="lazy"></a>
+    </div>
+    <div>
+      <span class="techbook-label reveal">New Book · Now on Amazon</span>
+      <h2 class="techbook-heading reveal d1">Technology Is a Tool,<br>People Are the Point</h2>
+      <p class="techbook-sub reveal d1">A Blueprint for a Flourishing Society with AI and Automation</p>
+      <div class="techbook-body reveal d2">
+        <p>This is the book that inspired <em>Sawyer’s Reach</em>. If the novel shows what happens when tech and power run unchecked, this 47-lesson handbook lays out the alternative &mdash; and it’s the model for the society in the sequel.</p>
+        <p><strong>We are not in a crisis of technology. We are in a crisis of imagination.</strong></p>
+        <ul class="techbook-list">
+          <li>An unconditional floor of essentials that never caps ambition</li>
+          <li>Real paths to livelihoods, with a shorter workweek as productivity rises</li>
+          <li>Sharing the gains of AI instead of concentrating them</li>
+          <li>Guardrails on AI, data, and control</li>
+          <li>Tools to start the conversation and small pilots where you live</li>
+        </ul>
+      </div>
+      <div class="hero-btns reveal d3">
+        <a href="https://a.co/d/08i4aUgG" target="_blank" rel="noopener" class="btn-primary">📘 Get It on Amazon</a>
+        <a href="#pitch" class="btn-secondary">Read About the Novel</a>
+      </div>
+      <p class="techbook-note reveal d3">Available as a Kindle ebook and paperback.</p>
+    </div>
+  </div>
+</section>
 
 <!-- Pitch -->
 <section class="pitch" id="pitch">
